@@ -1,0 +1,57 @@
+Date,App_Name,Category,Minutes_Used
+2026-07-01,Instagram,Social Media,95
+2026-07-01,YouTube,Entertainment,80
+2026-07-01,VS Code,Coding,180
+2026-07-01,WhatsApp,Communication,45
+2026-07-02,Instagram,Social Media,90
+2026-07-02,YouTube,Entertainment,70
+2026-07-02,VS Code,Coding,200
+2026-07-02,LeetCode,Education,60
+2026-07-03,Instagram,Social Media,120
+2026-07-03,Netflix,Entertainment,90
+2026-07-03,VS Code,Coding,150
+2026-07-03,Gmail,Productivity,30
+2026-07-04,WhatsApp,Communication,50
+2026-07-04,Instagram,Social Media,85
+2026-07-04,VS Code,Coding,210
+2026-07-04,ChatGPT,Education,70
+2026-07-05,YouTube,Entertainment,100
+2026-07-05,VS Code,Coding,190
+2026-07-05,LeetCode,Education,80
+2026-07-05,WhatsApp,Communication,40
+2026-07-06,Instagram,Social Media,110
+2026-07-06,Netflix,Entertainment,75
+2026-07-06,VS Code,Coding,220
+2026-07-06,Gmail,Productivity,35
+2026-07-07,Instagram,Social Media,100
+2026-07-07,YouTube,Entertainment,85
+2026-07-07,VS Code,Coding,205
+2026-07-07,ChatGPT,Education,65
+2026-07-08,Instagram,Social Media,105
+2026-07-08,YouTube,Entertainment,95
+2026-07-08,VS Code,Coding,195
+2026-07-08,WhatsApp,Communication,50
+2026-07-09,Instagram,Social Media,115
+2026-07-09,Netflix,Entertainment,80
+2026-07-09,LeetCode,Education,75
+2026-07-09,VS Code,Coding,210
+2026-07-10,Instagram,Social Media,90
+2026-07-10,YouTube,Entertainment,70
+2026-07-10,VS Code,Coding,230
+2026-07-10,Gmail,Productivity,30
+2026-07-11,Instagram,Social Media,130
+2026-07-11,Netflix,Entertainment,85
+2026-07-11,VS Code,Coding,180
+2026-07-11,ChatGPT,Education,90
+2026-07-12,Instagram,Social Media,100
+2026-07-12,YouTube,Entertainment,75
+2026-07-12,VS Code,Coding,210
+2026-07-12,WhatsApp,Communication,45
+2026-07-13,Instagram,Social Media,95
+2026-07-13,Netflix,Entertainment,100
+2026-07-13,LeetCode,Education,70
+2026-07-13,VS Code,Coding,200
+2026-07-14,Instagram,Social Media,120
+2026-07-14,YouTube,Entertainment,90
+2026-07-14,VS Code,Coding,220
+2026-07-14,Gmail,Productivity,40
