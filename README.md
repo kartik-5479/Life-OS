@@ -22,10 +22,10 @@ Monitor your screen habits, visualize productivity trends, and receive personali
 
 ### 🌐 Try Life-OS in Your Browser
 
-[![Open in Streamlit](https://img.shields.io/badge/🚀%20Launch%20Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_LINK)
+[![Open in Streamlit](https://img.shields.io/badge/🚀%20Launch%20Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://life-os-kar.streamlit.app/)
 
 **🔗 Live Application:**  
-YOUR_STREAMLIT_LINK
+https://life-os-kar.streamlit.app/
 
 > No installation required. Open the app directly in your browser and explore the AI-powered digital wellbeing dashboard.
 
